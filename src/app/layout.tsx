@@ -24,6 +24,13 @@ export const metadata: Metadata = {
   title: "well.dev — Technical content that brings attraction",
   description:
     "We craft technical content for SaaS, developer tools, and AI companies. Analyze your site for free.",
+  keywords: [
+    "technical content",
+    "developer tools",
+    "SaaS content marketing",
+    "AI companies",
+    "content strategy",
+  ],
   openGraph: {
     title: "well.dev — Technical content that brings attraction",
     description:
